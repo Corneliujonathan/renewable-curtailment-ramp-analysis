@@ -87,7 +87,7 @@ The objective is to analyse these conditions using hourly electricity demand and
 
 ## 1. Project Overview
 
-![Company Overview](screenshots/company_overview.webp)
+[![Company Overview](screenshots/company_overview.webp)](https://1drv.ms/i/c/fb6f5f165ff2fc82/IQBwGkyID_JmSZEGvFKXe6dtAW9qyJme7edrrUL30nN0vvo?e=6c6KWS)
 
 ## 2. Demand & Renewable Generation Overview
 
@@ -102,7 +102,7 @@ This dashboard compares electricity demand with solar and wind generation.
 - Hourly demand and net-load patterns.
 - Potential renewable surplus and deficit.
 
-![Demand and Renewable Generation Overview](screenshots/demand_renewable_overview.webp)
+["C:\Users\acer\OneDrive\Desktop\GridShift_Tesla_Energy\Screenshot\Demand_Renewable_energy_overview_Dashboard_2.png"](https://1drv.ms/i/c/fb6f5f165ff2fc82/IQDcOCF7xcjpSorvtQ8nsmLoAWtXaL9lSOR8ehnqiJdaB4E?e=8ndM2Z)
 
 ### Key Displayed Results
 
@@ -128,7 +128,7 @@ This dashboard investigates changes in net load between consecutive hours and hi
 - Selected-day hourly net-load analysis.
 - Solar and wind contributions to ramp behaviour.
 
-![Morning Net Load and Ramp Driver](screenshots/morning_net_load_ramp.webp)
+[![Morning Net Load and Ramp Driver](screenshots/morning_net_load_ramp.webp)](https://1drv.ms/i/c/fb6f5f165ff2fc82/IQBoM_rXBOcMTpYdyR8U0rYZAR_lnyksI8ilZAJvuC0W_zc?e=ApZ3fq)
 
 ### Key Displayed Results
 
@@ -155,7 +155,7 @@ This dashboard evaluates the reliability and completeness of the hourly dataset.
 - Consecutive hourly pairs.
 - Monthly data-quality comparison.
 
-![Data Quality and Validation](screenshots/data_quality_validation.webp)
+[![Data Quality and Validation](screenshots/data_quality_validation.webp)](https://1drv.ms/i/c/fb6f5f165ff2fc82/IQAMh8MlDSG3TIvDHKIPcQXxAWbOONPf5B4cfHVAsIk4mnY?e=P4ucn4)
 
 ### Key Displayed Results
 
@@ -183,7 +183,7 @@ This dashboard examines battery generation indicators, battery health, state of 
 - Required-energy comparison.
 - Battery reserve and dischargeable-capacity scenario.
 
-![Battery Utility and Sizing](screenshots/battery_utility_sizing.webp)
+[![Battery Utility and Sizing](screenshots/battery_utility_sizing.webp)](https://1drv.ms/i/c/fb6f5f165ff2fc82/IQBDotZ2rfcnQ61DSbtnANxvAVJ2955B1c-eR7TJv4kdQEc?e=4h3VkP)
 
 ### Key Displayed Results
 
@@ -246,15 +246,25 @@ Further validation of geographical boundaries, measurement units, duplicate reco
 
 ```text
 GridShift-Tesla-Energy/
+|
+├── dataset/
+|    ├── raw_data/
+|    └── cleaned_data/
+|
+├── SQL/
+|    └── gridshift_Energy_analysis.sql
+|    
+├── PowerBI/
+|   └── gridshift_Energy_analysis.sql
+|
+├── screenshots/
+|   ├── company_overview.webp
+|   ├── demand_renewable_overview.webp
+|   ├── morning_net_load_ramp.webp
+|   ├── data_quality_validation.webp
+|   └── battery_utility_sizing.webp
 │
-├── README.md
-│
-└── screenshots/
-    ├── company_overview.webp
-    ├── demand_renewable_overview.webp
-    ├── morning_net_load_ramp.webp
-    ├── data_quality_validation.webp
-    └── battery_utility_sizing.webp
+└── README.md
 ```
 
 ---
