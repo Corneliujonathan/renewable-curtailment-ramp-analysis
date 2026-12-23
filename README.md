@@ -87,7 +87,8 @@ The objective is to analyse these conditions using hourly electricity demand and
 
 ## 1. Project Overview
 
-https://1drv.ms/i/c/fb6f5f165ff2fc82/IQBwGkyID_JmSZEGvFKXe6dtAW9qyJme7edrrUL30nN0vvo?e=CRbUmN
+<img width="959" height="540" alt="Company_overview_Dashboard_1" src="https://github.com/user-attachments/assets/7b84b68f-8514-48e7-a2fb-89296c78e4f4" />
+
 
 ## 2. Demand & Renewable Generation Overview
 
@@ -102,7 +103,8 @@ This dashboard compares electricity demand with solar and wind generation.
 - Hourly demand and net-load patterns.
 - Potential renewable surplus and deficit.
 
-(https://1drv.ms/i/c/fb6f5f165ff2fc82/IQDcOCF7xcjpSorvtQ8nsmLoAWtXaL9lSOR8ehnqiJdaB4E?e=8ndM2Z)
+<img width="958" height="538" alt="Demand_Renewable_energy_overview_Dashboard_2" src="https://github.com/user-attachments/assets/90bd9ffe-5e5c-4cf2-8562-09a39886113e" />
+
 
 ### Key Displayed Results
 
@@ -128,7 +130,8 @@ This dashboard investigates changes in net load between consecutive hours and hi
 - Selected-day hourly net-load analysis.
 - Solar and wind contributions to ramp behaviour.
 
-(https://1drv.ms/i/c/fb6f5f165ff2fc82/IQBoM_rXBOcMTpYdyR8U0rYZAR_lnyksI8ilZAJvuC0W_zc?e=ApZ3fq)
+<img width="969" height="538" alt="Net_load_ramp_Dashboard_3" src="https://github.com/user-attachments/assets/7ef0ff63-b497-4ac2-84d8-e722167b40c9" />
+
 
 ### Key Displayed Results
 
@@ -155,7 +158,8 @@ This dashboard evaluates the reliability and completeness of the hourly dataset.
 - Consecutive hourly pairs.
 - Monthly data-quality comparison.
 
-(https://1drv.ms/i/c/fb6f5f165ff2fc82/IQAMh8MlDSG3TIvDHKIPcQXxAWbOONPf5B4cfHVAsIk4mnY?e=P4ucn4)
+<img width="964" height="544" alt="Data_quality_validation_Dashboard_4" src="https://github.com/user-attachments/assets/e4cc3c5e-2ffc-4652-a50c-c97b4dcdf807" />
+
 
 ### Key Displayed Results
 
@@ -183,7 +187,8 @@ This dashboard examines battery generation indicators, battery health, state of 
 - Required-energy comparison.
 - Battery reserve and dischargeable-capacity scenario.
 
-](https://1drv.ms/i/c/fb6f5f165ff2fc82/IQBDotZ2rfcnQ61DSbtnANxvAVJ2955B1c-eR7TJv4kdQEc?e=4h3VkP)
+<img width="969" height="540" alt="Battery_Utility_sizing_Dashboard_5" src="https://github.com/user-attachments/assets/0d678b06-6d44-4c16-b6d0-35ecefbb4c29" />
+
 
 ### Key Displayed Results
 
